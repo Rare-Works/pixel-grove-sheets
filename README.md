@@ -14,7 +14,7 @@ Frames go from left to right, 12 to a row, then on to the next row. Play them at
 
 ## How they were made
 
-The drawing code ran once, in a headless browser, inside a frame that can't load or send anything. Each sprite was drawn for up to a few hundred frames, and the shortest run that repeats became its sheet. The PNGs hold only the colors they use; every pixel is the same as what the code drew.
+The drawing code ran once, in a headless browser, inside a frame that can't load or send anything. Each sprite was drawn for up to a few hundred frames, and the shortest run that repeats became its sheet. One sprite, `evolution_button` in `mono`, never repeats and is left out: 29,999 sheets. The PNGs hold only the colors they use; every pixel is the same as what the code drew.
 
 Made from commit `b7d638b137163b42a16da3ccf7abc97b45161e80`.
 
