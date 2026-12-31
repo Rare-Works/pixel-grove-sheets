@@ -1,5 +1,7 @@
 # Pixel Grove sheets
 
+> **These sheets have moved** to our [super-rare-asset-pack](https://github.com/Rare-Works/super-rare-asset-pack). They are the same files. [game-assets](https://github.com/Rare-Works/game-assets) reads them from there since version 0.101.0. This repo closes on January 31, 2027, so please update before then.
+
 [Pixel Grove](https://github.com/goemon-labs/pixel-grove) by [goemon-labs](https://github.com/goemon-labs) is a collection of 30,000 animated pixel sprites: 6,000 subjects, each in 5 styles. Its maker publishes them as JavaScript that draws them. This repo holds the same sprites as plain PNG sheets, for programs that want a picture and not code.
 
 **All of the art is Goemon's.** We only drew it into files. See everything, and copy or download it, in [the maker's own catalog](https://goemon-labs.github.io/pixel-grove/).
